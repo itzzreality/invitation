@@ -5,31 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>Shamil &amp; Shifana — Wedding Invitation</title>
 
-    <!-- Google Fonts: Amiri (Arabic Calligraphy), Cormorant Garamond (Serif), Great Vibes (Script), Montserrat (Sans) -->
+    <!-- Google Fonts: Amiri (Arabic Calligraphy), Great Vibes (Script), Playfair Display & Cormorant Garamond (Serif), Montserrat (Sans) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
     <style>
         /* =========================================================
            1. RESET & DESIGN TOKENS
            ========================================================= */
         :root {
-            --maroon-deep: #4A0A1B;
-            --maroon-mid: #7A1836;
-            --berry: #B83B5E;
-            --rose: #DF7491;
-            --blush: #F4A6B8;
-            --champagne: #F3D5C8;
-            --rose-gold: #E8B4A0;
-            --white: #FFFFFF;
-            --ivory: #FFF7F4;
-            --glass-bg: rgba(74, 10, 27, 0.56);
-            --glass-border: rgba(243, 213, 200, 0.36);
-            --glass-border-hover: rgba(243, 213, 200, 0.82);
+            --maroon-deep: #42081a;
+            --maroon-mid: #7a1c39;
+            --berry: #a83256;
+            --blush: #d9829d;
+            --champagne: #f7d7c4;
+            --rose-gold: #e5b8a8;
+            --ivory: #fff8f5;
+            --white: #ffffff;
+            --glass-bg: rgba(66, 8, 26, 0.56);
+            --glass-border: rgba(247, 215, 196, 0.36);
+            --glass-border-hover: rgba(247, 215, 196, 0.88);
             --shadow-deep: 0 22px 58px rgba(34, 4, 13, 0.48);
             --font-arabic: 'Amiri', 'Traditional Arabic', Georgia, serif;
-            --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+            --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+            --font-cormorant: 'Cormorant Garamond', Georgia, serif;
             --font-script: 'Great Vibes', 'Brush Script MT', cursive, serif;
             --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         }
@@ -50,9 +50,9 @@
             color: var(--ivory);
             background-color: var(--maroon-deep);
             background-image:
-                radial-gradient(circle at 18% 12%, rgba(244, 166, 184, 0.22) 0%, transparent 45%),
-                radial-gradient(circle at 82% 88%, rgba(243, 213, 200, 0.2) 0%, transparent 48%),
-                linear-gradient(155deg, #4A0A1B 0%, #7A1836 34%, #B83B5E 68%, #F4A6B8 100%);
+                radial-gradient(circle at 18% 12%, rgba(247, 215, 196, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 82% 88%, rgba(217, 130, 157, 0.24) 0%, transparent 48%),
+                linear-gradient(155deg, #42081a 0%, #7a1c39 42%, #a83256 72%, #d9829d 100%);
             background-attachment: fixed;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
@@ -79,7 +79,7 @@
         .particle {
             position: absolute;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(255, 245, 239, 0.94) 0%, rgba(232, 180, 160, 0.36) 55%, rgba(232, 180, 160, 0) 100%);
+            background: radial-gradient(circle, rgba(255, 248, 245, 0.94) 0%, rgba(229, 184, 168, 0.36) 55%, rgba(229, 184, 168, 0) 100%);
             opacity: 0;
             animation: floatParticle linear infinite;
         }
@@ -90,14 +90,14 @@
                 opacity: 0;
             }
             15% {
-                opacity: 0.75;
+                opacity: 0.72;
             }
             50% {
                 transform: translateY(50vh) translateX(18px) scale(1);
                 opacity: 0.45;
             }
             85% {
-                opacity: 0.65;
+                opacity: 0.62;
             }
             100% {
                 transform: translateY(-12vh) translateX(-14px) scale(0.75);
@@ -107,8 +107,8 @@
 
         .corner-ornament {
             position: fixed;
-            width: clamp(60px, 11vw, 128px);
-            height: clamp(60px, 11vw, 128px);
+            width: clamp(58px, 11vw, 126px);
+            height: clamp(58px, 11vw, 126px);
             pointer-events: none;
             z-index: 2;
             opacity: 0.56;
@@ -121,7 +121,7 @@
         .corner-br { bottom: 8px; right: 8px; transform: scale(-1, -1); }
 
         /* =========================================================
-           3. STRICT TWO-PAGE FIXED SPA ARCHITECTURE
+           3. STRICT TWO-PAGE FIXED-VIEWPORT SPA ARCHITECTURE
            ========================================================= */
         .page-view {
             position: fixed;
@@ -149,14 +149,13 @@
         }
 
         /* =========================================================
-           4. PAGE 1: INVITATION & SCRATCH-TO-REVEAL CARD
+           4. PAGE 1: INVITATION FRONT PAGE (NON-OVERLAPPING)
            ========================================================= */
         #page-invite {
             justify-content: space-between;
             align-items: center;
             padding: clamp(14px, 2.8vh, 30px) clamp(14px, 4vw, 40px);
-            overflow-y: auto;
-            overflow-x: hidden;
+            overflow: hidden;
         }
 
         .invite-inner {
@@ -167,7 +166,7 @@
             flex-direction: column;
             justify-content: space-between;
             align-items: center;
-            gap: clamp(8px, 1.8vh, 20px);
+            gap: clamp(8px, 1.8vh, 18px);
             text-align: center;
         }
 
@@ -178,28 +177,27 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding-top: clamp(4px, 1vh, 12px);
+            padding-top: clamp(2px, 0.8vh, 10px);
         }
 
         .bismillah-arabic {
             font-family: var(--font-arabic);
-            font-size: clamp(1.65rem, 4.4vw, 3.1rem);
+            font-size: clamp(1.55rem, 4.2vw, 3rem);
             font-weight: 700;
             line-height: 1.8;
             color: var(--champagne);
             text-shadow: 0 4px 18px rgba(42, 4, 14, 0.55);
-            margin-bottom: clamp(4px, 1vh, 10px);
+            margin-bottom: clamp(4px, 1vh, 8px);
             direction: rtl;
         }
 
         .bismillah-sub {
             font-family: var(--font-sans);
-            font-size: clamp(0.6rem, 1.3vw, 0.78rem);
+            font-size: clamp(0.58rem, 1.25vw, 0.76rem);
             font-weight: 500;
             letter-spacing: 0.28em;
             text-transform: uppercase;
-            color: rgba(243, 213, 200, 0.92);
-            margin-top: 2px;
+            color: rgba(247, 215, 196, 0.92);
         }
 
         /* Middle Names & Blessing Section */
@@ -209,42 +207,70 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: clamp(6px, 1.4vh, 14px);
+            gap: clamp(4px, 1.2vh, 12px);
             padding: 0 8px;
         }
 
         .invite-subtitle {
-            font-family: var(--font-serif);
+            font-family: var(--font-cormorant);
             font-style: italic;
-            font-size: clamp(0.95rem, 2.25vw, 1.4rem);
+            font-size: clamp(0.95rem, 2.2vw, 1.38rem);
             font-weight: 400;
-            color: rgba(255, 247, 244, 0.94);
+            color: rgba(255, 248, 245, 0.94);
             letter-spacing: 0.02em;
             max-width: 600px;
         }
 
         .couple-names {
             font-family: var(--font-script);
-            font-size: clamp(3.15rem, 9.6vw, 6.4rem);
+            font-size: clamp(3rem, 9.4vw, 6.2rem);
             font-weight: 400;
             line-height: 1.1;
-            background: linear-gradient(180deg, #FFFFFF 0%, #F3D5C8 55%, #E8B4A0 100%);
+            background: linear-gradient(180deg, #ffffff 0%, #f7d7c4 55%, #e5b8a8 100%);
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
             filter: drop-shadow(0 6px 22px rgba(34, 4, 12, 0.45));
-            padding: 4px 14px;
+            padding: 4px 12px;
         }
 
         .couple-amp {
-            font-family: var(--font-serif);
+            font-family: var(--font-cormorant);
             font-style: italic;
             font-size: 0.68em;
             margin: 0 0.14em;
-            background: linear-gradient(180deg, #F3D5C8 0%, #E8B4A0 100%);
+            background: linear-gradient(180deg, #f7d7c4 0%, #e5b8a8 100%);
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
+        }
+
+        /* Wedding Date & Time */
+        .date-block {
+            flex: 0 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .wedding-date {
+            font-family: var(--font-serif);
+            font-size: clamp(1.2rem, 2.9vw, 1.95rem);
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            color: var(--white);
+            text-shadow: 0 2px 12px rgba(42, 4, 14, 0.42);
+            line-height: 1.2;
+        }
+
+        .wedding-time {
+            font-family: var(--font-sans);
+            font-size: clamp(0.62rem, 1.25vw, 0.8rem);
+            font-weight: 500;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--champagne);
         }
 
         /* Delicate Horizontal Divider */
@@ -261,7 +287,7 @@
         .ornate-divider-line {
             flex: 1;
             height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(243, 213, 200, 0.9), transparent);
+            background: linear-gradient(90deg, transparent, rgba(247, 215, 196, 0.9), transparent);
         }
 
         .ornate-divider-diamond {
@@ -270,77 +296,54 @@
             background: var(--champagne);
             transform: rotate(45deg);
             flex-shrink: 0;
-            box-shadow: 0 0 10px rgba(243, 213, 200, 0.75);
+            box-shadow: 0 0 10px rgba(247, 215, 196, 0.75);
         }
 
-        /* Bottom (~45%): Scratch-to-Reveal Date + Countdown Card */
-        .scratch-card-wrapper {
+        /* Bottom (~40%): Clickable Glassmorphism Countdown Card */
+        .countdown-card {
             width: 100%;
             max-width: 820px;
-            flex: 0 0 45%;
-            min-height: 235px;
-            position: relative;
-            border-radius: 26px;
-            overflow: hidden;
-            box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(255, 255, 255, 0.24);
-            border: 1.5px solid var(--glass-border);
-            background: linear-gradient(165deg, rgba(74, 10, 27, 0.68) 0%, rgba(122, 24, 54, 0.56) 55%, rgba(184, 59, 94, 0.48) 100%);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .scratch-card-wrapper.is-revealed {
-            cursor: pointer;
-        }
-
-        .scratch-card-wrapper.is-revealed:hover,
-        .scratch-card-wrapper.is-revealed:focus-visible {
-            transform: translateY(-4px);
-            border-color: var(--glass-border-hover);
-            box-shadow:
-                0 28px 66px rgba(34, 4, 13, 0.52),
-                0 0 34px rgba(244, 166, 184, 0.34),
-                inset 0 1px 0 rgba(255, 255, 255, 0.36);
-            outline: none;
-        }
-
-        /* Underlying Revealed Content (Date + Countdown) */
-        .reveal-content {
-            width: 100%;
-            height: 100%;
+            flex: 0 0 40%;
+            min-height: 200px;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: space-between;
-            gap: clamp(8px, 1.5vh, 14px);
-            padding: clamp(14px, 2.4vh, 24px) clamp(14px, 3vw, 30px);
+            gap: clamp(8px, 1.5vh, 16px);
+            padding: clamp(14px, 2.5vh, 26px) clamp(14px, 3vw, 32px);
+            border-radius: 26px;
+            cursor: pointer;
+            text-align: center;
+            border: 1.5px solid var(--glass-border);
+            background: linear-gradient(165deg, rgba(66, 8, 26, 0.65) 0%, rgba(122, 28, 57, 0.55) 55%, rgba(168, 50, 86, 0.45) 100%);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
             user-select: none;
             -webkit-user-select: none;
         }
 
-        .reveal-date-group {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 4px;
+        .countdown-card:hover,
+        .countdown-card:focus-visible {
+            transform: translateY(-4px);
+            border-color: var(--glass-border-hover);
+            box-shadow:
+                0 28px 66px rgba(34, 4, 13, 0.54),
+                0 0 36px rgba(217, 130, 157, 0.42),
+                inset 0 1px 0 rgba(255, 255, 255, 0.36);
+            outline: none;
         }
 
-        .wedding-date {
-            font-family: var(--font-serif);
-            font-size: clamp(1.25rem, 3.1vw, 2.1rem);
-            font-weight: 600;
-            letter-spacing: 0.04em;
-            color: var(--white);
-            text-shadow: 0 2px 12px rgba(42, 4, 14, 0.42);
-            line-height: 1.15;
+        .countdown-card:active {
+            transform: translateY(-1px) scale(0.992);
         }
 
-        .wedding-time {
+        .countdown-heading {
             font-family: var(--font-sans);
-            font-size: clamp(0.62rem, 1.3vw, 0.8rem);
+            font-size: clamp(0.6rem, 1.25vw, 0.78rem);
             font-weight: 500;
-            letter-spacing: 0.22em;
+            letter-spacing: 0.28em;
             text-transform: uppercase;
             color: var(--champagne);
         }
@@ -357,16 +360,16 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding: clamp(10px, 1.8vh, 18px) clamp(6px, 1.2vw, 12px);
-            background: linear-gradient(160deg, rgba(255, 255, 255, 0.16) 0%, rgba(184, 59, 94, 0.22) 100%);
-            border: 1px solid rgba(243, 213, 200, 0.4);
+            padding: clamp(10px, 2vh, 20px) clamp(6px, 1.2vw, 12px);
+            background: linear-gradient(160deg, rgba(255, 255, 255, 0.16) 0%, rgba(168, 50, 86, 0.24) 100%);
+            border: 1px solid rgba(247, 215, 196, 0.42);
             border-radius: 16px;
             box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26), 0 8px 20px rgba(34, 4, 13, 0.24);
         }
 
         .countdown-num {
             font-family: var(--font-serif);
-            font-size: clamp(1.75rem, 4.8vw, 3.6rem);
+            font-size: clamp(1.85rem, 5.2vw, 3.8rem);
             font-weight: 700;
             line-height: 1;
             color: var(--white);
@@ -375,7 +378,7 @@
         }
 
         .countdown-label {
-            margin-top: clamp(3px, 0.7vh, 7px);
+            margin-top: clamp(4px, 0.8vh, 8px);
             font-family: var(--font-sans);
             font-size: clamp(0.58rem, 1.1vw, 0.72rem);
             font-weight: 500;
@@ -392,45 +395,16 @@
             font-size: clamp(0.68rem, 1.3vw, 0.82rem);
             font-weight: 500;
             color: var(--ivory);
-            letter-spacing: 0.04em;
-            padding: 6px 16px;
+            letter-spacing: 0.05em;
+            padding: 6px 18px;
             border-radius: 999px;
             background: rgba(255, 255, 255, 0.12);
-            border: 1px solid rgba(243, 213, 200, 0.42);
-            opacity: 0;
-            transform: translateY(6px);
-            transition: opacity 0.5s ease 0.2s, transform 0.5s ease 0.2s, background 0.25s ease;
+            border: 1px solid rgba(247, 215, 196, 0.44);
+            transition: background 0.25s ease;
         }
 
-        .scratch-card-wrapper.is-revealed .countdown-hint {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .scratch-card-wrapper.is-revealed:hover .countdown-hint {
-            background: rgba(243, 213, 200, 0.22);
-        }
-
-        /* Scratch-off Foil Canvas Layer */
-        #scratch-canvas {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            display: block;
-            z-index: 5;
-            touch-action: none;
-            cursor: grab;
-            transition: opacity 0.6s ease;
-        }
-
-        #scratch-canvas:active {
-            cursor: grabbing;
-        }
-
-        #scratch-canvas.is-faded {
-            opacity: 0;
-            pointer-events: none;
+        .countdown-card:hover .countdown-hint {
+            background: rgba(247, 215, 196, 0.24);
         }
 
         /* =========================================================
@@ -452,7 +426,7 @@
             justify-content: space-between;
             gap: clamp(8px, 1.5vh, 14px);
             padding: clamp(12px, 2.2vh, 22px) clamp(14px, 2.8vw, 28px);
-            background: linear-gradient(170deg, rgba(74, 10, 27, 0.8) 0%, rgba(122, 24, 54, 0.7) 60%, rgba(184, 59, 94, 0.58) 100%);
+            background: linear-gradient(170deg, rgba(66, 8, 26, 0.82) 0%, rgba(122, 28, 57, 0.72) 60%, rgba(168, 50, 86, 0.58) 100%);
             border: 1.5px solid var(--glass-border);
             border-radius: 26px;
             box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(255, 255, 255, 0.22);
@@ -474,7 +448,7 @@
             gap: 6px;
             padding: 7px 14px;
             border-radius: 999px;
-            border: 1px solid rgba(243, 213, 200, 0.48);
+            border: 1px solid rgba(247, 215, 196, 0.48);
             background: rgba(255, 255, 255, 0.1);
             color: var(--ivory);
             font-family: var(--font-sans);
@@ -485,7 +459,7 @@
         }
 
         .btn-back:hover {
-            background: rgba(243, 213, 200, 0.22);
+            background: rgba(247, 215, 196, 0.22);
             border-color: var(--champagne);
             transform: translateX(-2px);
         }
@@ -514,7 +488,7 @@
 
         .venue-page-title {
             font-family: var(--font-serif);
-            font-size: clamp(1.45rem, 3.4vw, 2.2rem);
+            font-size: clamp(1.4rem, 3.3vw, 2.15rem);
             font-weight: 600;
             color: var(--white);
             line-height: 1.15;
@@ -530,7 +504,7 @@
             gap: 14px;
             padding: clamp(10px, 1.8vh, 16px) clamp(14px, 2.2vw, 20px);
             background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(243, 213, 200, 0.28);
+            border: 1px solid rgba(247, 215, 196, 0.28);
             border-radius: 16px;
         }
 
@@ -540,7 +514,7 @@
 
         .venue-name {
             font-family: var(--font-serif);
-            font-size: clamp(1.15rem, 2.5vw, 1.55rem);
+            font-size: clamp(1.12rem, 2.4vw, 1.5rem);
             font-weight: 600;
             color: var(--champagne);
             line-height: 1.2;
@@ -551,7 +525,7 @@
             font-family: var(--font-sans);
             font-size: clamp(0.74rem, 1.45vw, 0.88rem);
             line-height: 1.45;
-            color: rgba(255, 247, 244, 0.92);
+            color: rgba(255, 248, 245, 0.92);
         }
 
         .btn-copy {
@@ -561,8 +535,8 @@
             gap: 6px;
             padding: 8px 14px;
             border-radius: 10px;
-            border: 1px solid rgba(243, 213, 200, 0.52);
-            background: rgba(74, 10, 27, 0.45);
+            border: 1px solid rgba(247, 215, 196, 0.52);
+            background: rgba(66, 8, 26, 0.45);
             color: var(--champagne);
             font-family: var(--font-sans);
             font-size: clamp(0.72rem, 1.35vw, 0.8rem);
@@ -573,19 +547,19 @@
         }
 
         .btn-copy:hover {
-            background: rgba(243, 213, 200, 0.2);
+            background: rgba(247, 215, 196, 0.2);
             border-color: var(--champagne);
         }
 
         /* Flexible Google Maps Container */
         .venue-map-container {
             flex: 1 1 auto;
-            min-height: 160px;
+            min-height: 180px;
             width: 100%;
             border-radius: 16px;
             overflow: hidden;
-            border: 1px solid rgba(243, 213, 200, 0.35);
-            background: rgba(74, 10, 27, 0.45);
+            border: 1px solid rgba(247, 215, 196, 0.35);
+            background: rgba(66, 8, 26, 0.45);
             position: relative;
         }
 
@@ -622,7 +596,7 @@
         }
 
         .btn-action-primary {
-            background: linear-gradient(135deg, #F3D5C8 0%, #E8B4A0 100%);
+            background: linear-gradient(135deg, #f7d7c4 0%, #e5b8a8 100%);
             color: var(--maroon-deep);
             border: none;
             box-shadow: 0 6px 20px rgba(34, 4, 13, 0.32);
@@ -636,11 +610,11 @@
         .btn-action-secondary {
             background: rgba(255, 255, 255, 0.1);
             color: var(--champagne);
-            border: 1px solid rgba(243, 213, 200, 0.52);
+            border: 1px solid rgba(247, 215, 196, 0.52);
         }
 
         .btn-action-secondary:hover {
-            background: rgba(243, 213, 200, 0.2);
+            background: rgba(247, 215, 196, 0.2);
             transform: translateY(-2px);
         }
 
@@ -674,9 +648,9 @@
            6. RESPONSIVE BREAKPOINTS
            ========================================================= */
         @media (max-width: 600px) {
-            .scratch-card-wrapper {
+            .countdown-card {
                 flex: 0 0 auto;
-                min-height: 270px;
+                min-height: 220px;
                 border-radius: 20px;
             }
 
@@ -706,15 +680,18 @@
             }
         }
 
-        @media (max-height: 560px) {
+        @media (max-height: 580px) {
+            #page-invite,
             #page-venue {
                 overflow-y: auto;
                 align-items: flex-start;
             }
 
+            .invite-inner,
             .venue-shell {
                 height: auto;
                 min-height: 100%;
+                margin: 0 auto;
             }
 
             .venue-map-container {
@@ -760,21 +737,27 @@
     </svg>
 
     <!-- =================================================================
-         PAGE 1: MAIN INVITATION & SCRATCH-TO-REVEAL DATE + COUNTDOWN
+         PAGE 1: MAIN INVITATION & LIVE CLICKABLE COUNTDOWN
          ================================================================= -->
     <section id="page-invite" class="page-view page-active" aria-label="Wedding Invitation">
         <div class="invite-inner">
 
             <!-- Top: Bismillah Calligraphy -->
             <div class="bismillah-block">
-                <div class="bismillah-arabic" lang="ar">بسم الله الرحمن الرحيم</div>
-                <div class="bismillah-sub">Bismillahir Rahmanir Rahim</div>
+                <div class="bismillah-arabic" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                <div class="bismillah-sub">BISMILLAHIR RAHMANIR RAHIM</div>
             </div>
 
             <!-- Middle: Subtitle & Couple Names -->
             <div class="hero-block">
                 <p class="invite-subtitle">With the blessings of Allah, we invite you to celebrate the wedding of</p>
                 <h1 class="couple-names">Shamil <span class="couple-amp">&amp;</span> Shifana</h1>
+            </div>
+
+            <!-- Date & Time Line -->
+            <div class="date-block">
+                <div class="wedding-date">Sunday, 24th January 2027</div>
+                <div class="wedding-time">INSHA ALLAH &bull; WEDDING AT 12:00 PM</div>
             </div>
 
             <!-- Ornate Divider -->
@@ -784,41 +767,32 @@
                 <span class="ornate-divider-line"></span>
             </div>
 
-            <!-- Bottom (~45%): Interactive Scratch Card covering Date + Countdown -->
-            <div id="scratch-card" class="scratch-card-wrapper" role="region" aria-label="Scratch to reveal the wedding date and countdown">
-                <!-- Revealed Content (Date + Countdown Timer) -->
-                <div id="reveal-content" class="reveal-content">
-                    <div class="reveal-date-group">
-                        <div class="wedding-date">Sunday, 24th January 2027</div>
-                        <div class="wedding-time">Insha Allah &bull; Wedding at 12:00 PM</div>
-                    </div>
+            <!-- Bottom (~40%): Directly Visible Clickable Countdown Timer Card -->
+            <div id="countdown-trigger" class="countdown-card" role="button" tabindex="0" aria-label="Countdown to the wedding. Tap for Venue and Map">
+                <div class="countdown-heading">Counting Down to Our Wedding</div>
 
-                    <div class="countdown-grid">
-                        <div class="countdown-unit">
-                            <span id="cd-days" class="countdown-num">00</span>
-                            <span class="countdown-label">Days</span>
-                        </div>
-                        <div class="countdown-unit">
-                            <span id="cd-hours" class="countdown-num">00</span>
-                            <span class="countdown-label">Hours</span>
-                        </div>
-                        <div class="countdown-unit">
-                            <span id="cd-minutes" class="countdown-num">00</span>
-                            <span class="countdown-label">Minutes</span>
-                        </div>
-                        <div class="countdown-unit">
-                            <span id="cd-seconds" class="countdown-num">00</span>
-                            <span class="countdown-label">Seconds</span>
-                        </div>
+                <div class="countdown-grid">
+                    <div class="countdown-unit">
+                        <span id="cd-days" class="countdown-num">00</span>
+                        <span class="countdown-label">Days</span>
                     </div>
-
-                    <div class="countdown-hint">
-                        <span>Tap countdown to view Venue &amp; Map &rarr;</span>
+                    <div class="countdown-unit">
+                        <span id="cd-hours" class="countdown-num">00</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span id="cd-minutes" class="countdown-num">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span id="cd-seconds" class="countdown-num">00</span>
+                        <span class="countdown-label">Seconds</span>
                     </div>
                 </div>
 
-                <!-- Metallic Rose-Gold Scratch Foil Canvas -->
-                <canvas id="scratch-canvas" aria-label="Scratch off to reveal the date and countdown"></canvas>
+                <div class="countdown-hint">
+                    <span>Tap for Venue &amp; Map &rarr;</span>
+                </div>
             </div>
 
         </div>
@@ -836,16 +810,16 @@
                     <span>&larr;</span>
                     <span>Back to Invitation</span>
                 </button>
-                <div class="topbar-bismillah" lang="ar">بسم الله</div>
+                <div class="topbar-bismillah" lang="ar">بِسْمِ اللَّهِ</div>
             </div>
 
             <!-- Compact Header -->
             <div class="venue-header">
-                <div class="venue-date-kicker">Sunday, 24th January 2027</div>
+                <div class="venue-date-kicker">SUNDAY, 24TH JANUARY 2027</div>
                 <h2 class="venue-page-title">Venue &amp; Location</h2>
             </div>
 
-            <!-- Compact Venue Card (No timings shown) -->
+            <!-- Compact Venue Card (NO event timing boxes) -->
             <div class="venue-info-card">
                 <div class="venue-info-text">
                     <h3 class="venue-name">TK Garden Auditorium</h3>
@@ -963,206 +937,11 @@
             setInterval(updateCountdown, 1000);
 
             // ---------------------------------------------------------
-            // 3. Interactive HTML5 Canvas Scratch-Off Foil Layer
-            // ---------------------------------------------------------
-            const scratchCard = document.getElementById("scratch-card");
-            const scratchCanvas = document.getElementById("scratch-canvas");
-            const ctx = scratchCanvas.getContext("2d", { willReadFrequently: true });
-
-            let isRevealed = false;
-            let isDrawing = false;
-            let lastPoint = null;
-            let lastCheckTime = 0;
-
-            function drawFoilSurface() {
-                const rect = scratchCard.getBoundingClientRect();
-                const width = Math.max(1, Math.floor(rect.width));
-                const height = Math.max(1, Math.floor(rect.height));
-
-                // Reset canvas dimensions to match container exactly
-                scratchCanvas.width = width;
-                scratchCanvas.height = height;
-
-                ctx.globalCompositeOperation = "source-over";
-
-                // Luxurious metallic rose-gold / champagne gradient
-                const grad = ctx.createLinearGradient(0, 0, width, height);
-                grad.addColorStop(0, "#D99B84");
-                grad.addColorStop(0.24, "#F3D5C8");
-                grad.addColorStop(0.48, "#C98570");
-                grad.addColorStop(0.76, "#F7E2D8");
-                grad.addColorStop(1, "#BA7561");
-                ctx.fillStyle = grad;
-                ctx.fillRect(0, 0, width, height);
-
-                // Subtle diagonal shimmer lines
-                ctx.save();
-                ctx.strokeStyle = "rgba(255, 255, 255, 0.22)";
-                ctx.lineWidth = 10;
-                for (let x = -height; x < width + height; x += 38) {
-                    ctx.beginPath();
-                    ctx.moveTo(x, 0);
-                    ctx.lineTo(x + height * 0.65, height);
-                    ctx.stroke();
-                }
-                ctx.restore();
-
-                // Soft inner ornamental border
-                ctx.save();
-                ctx.strokeStyle = "rgba(74, 10, 27, 0.22)";
-                ctx.lineWidth = 1.5;
-                ctx.strokeRect(12, 12, width - 24, height - 24);
-                ctx.restore();
-
-                // Centered sparkle icon + prompt text
-                const centerX = width / 2;
-                const centerY = height / 2;
-                const fontSize = Math.max(14, Math.min(24, Math.round(width * 0.032)));
-
-                ctx.save();
-                ctx.textAlign = "center";
-                ctx.textBaseline = "middle";
-                ctx.fillStyle = "#4A0A1B";
-
-                // Sparkle icon above text
-                ctx.font = `600 ${Math.round(fontSize * 1.4)}px Montserrat, sans-serif`;
-                ctx.fillText("✦", centerX, centerY - fontSize * 1.45);
-
-                // Main scratch prompt
-                ctx.font = `600 ${fontSize}px 'Cormorant Garamond', Georgia, serif`;
-                ctx.fillText("Scratch to reveal the Date & Countdown", centerX, centerY + 2);
-
-                // Subtle helper cue below
-                ctx.font = `500 ${Math.max(10, Math.round(fontSize * 0.56))}px Montserrat, sans-serif`;
-                ctx.fillStyle = "rgba(74, 10, 27, 0.72)";
-                ctx.fillText("Rub gently with your finger or cursor", centerX, centerY + fontSize * 1.4);
-                ctx.restore();
-            }
-
-            function getPointerPos(e) {
-                const rect = scratchCanvas.getBoundingClientRect();
-                let clientX, clientY;
-                if (e.touches && e.touches.length > 0) {
-                    clientX = e.touches[0].clientX;
-                    clientY = e.touches[0].clientY;
-                } else {
-                    clientX = e.clientX;
-                    clientY = e.clientY;
-                }
-                return {
-                    x: clientX - rect.left,
-                    y: clientY - rect.top
-                };
-            }
-
-            function scratchStroke(from, to) {
-                const brushRadius = Math.max(20, Math.min(34, scratchCanvas.width * 0.045));
-                ctx.globalCompositeOperation = "destination-out";
-                ctx.lineWidth = brushRadius * 2;
-                ctx.lineCap = "round";
-                ctx.lineJoin = "round";
-                ctx.beginPath();
-                ctx.moveTo(from.x, from.y);
-                ctx.lineTo(to.x, to.y);
-                ctx.stroke();
-
-                ctx.beginPath();
-                ctx.arc(to.x, to.y, brushRadius, 0, Math.PI * 2);
-                ctx.fill();
-            }
-
-            function checkRevealProgress() {
-                if (isRevealed) return;
-                const now = Date.now();
-                if (now - lastCheckTime < 140) return;
-                lastCheckTime = now;
-
-                const width = scratchCanvas.width;
-                const height = scratchCanvas.height;
-                if (!width || !height) return;
-
-                try {
-                    const imageData = ctx.getImageData(0, 0, width, height).data;
-                    let transparentCount = 0;
-                    const step = 16; // sample every 4th pixel for fast performance
-                    const totalSampled = Math.floor(imageData.length / step);
-
-                    for (let i = 3; i < imageData.length; i += step) {
-                        if (imageData[i] < 128) {
-                            transparentCount++;
-                        }
-                    }
-
-                    const ratio = transparentCount / totalSampled;
-                    if (ratio >= 0.45) {
-                        isRevealed = true;
-                        scratchCanvas.classList.add("is-faded");
-                        scratchCard.classList.add("is-revealed");
-                        scratchCard.setAttribute("tabindex", "0");
-                        scratchCard.setAttribute("role", "button");
-                        scratchCard.setAttribute("aria-label", "Tap countdown to view venue and map");
-                    }
-                } catch (err) {
-                    // Fallback if canvas pixel read fails
-                }
-            }
-
-            function startScratch(e) {
-                if (isRevealed) return;
-                e.preventDefault();
-                isDrawing = true;
-                const pos = getPointerPos(e);
-                lastPoint = pos;
-                scratchStroke(pos, pos);
-                checkRevealProgress();
-            }
-
-            function moveScratch(e) {
-                if (!isDrawing || isRevealed) return;
-                e.preventDefault();
-                const pos = getPointerPos(e);
-                if (lastPoint) {
-                    scratchStroke(lastPoint, pos);
-                }
-                lastPoint = pos;
-                checkRevealProgress();
-            }
-
-            function endScratch() {
-                if (!isDrawing) return;
-                isDrawing = false;
-                lastPoint = null;
-                checkRevealProgress();
-            }
-
-            // Mouse events
-            scratchCanvas.addEventListener("mousedown", startScratch);
-            scratchCanvas.addEventListener("mousemove", moveScratch);
-            window.addEventListener("mouseup", endScratch);
-            scratchCanvas.addEventListener("mouseleave", endScratch);
-
-            // Touch events (touch-action: none prevents scrolling)
-            scratchCanvas.addEventListener("touchstart", startScratch, { passive: false });
-            scratchCanvas.addEventListener("touchmove", moveScratch, { passive: false });
-            scratchCanvas.addEventListener("touchend", endScratch);
-            scratchCanvas.addEventListener("touchcancel", endScratch);
-
-            // Draw initial foil after layout settles
-            window.addEventListener("load", drawFoilSurface);
-            requestAnimationFrame(drawFoilSurface);
-
-            let resizeTimer = null;
-            window.addEventListener("resize", function () {
-                if (isRevealed) return;
-                clearTimeout(resizeTimer);
-                resizeTimer = setTimeout(drawFoilSurface, 180);
-            });
-
-            // ---------------------------------------------------------
-            // 4. Two-Page SPA Navigation (Locked until revealed)
+            // 3. Two-Page SPA Navigation
             // ---------------------------------------------------------
             const pageInvite = document.getElementById("page-invite");
             const pageVenue = document.getElementById("page-venue");
+            const countdownTrigger = document.getElementById("countdown-trigger");
             const btnBack = document.getElementById("btn-back");
 
             function showVenuePage() {
@@ -1183,23 +962,17 @@
                 pageInvite.scrollTop = 0;
             }
 
-            scratchCard.addEventListener("click", function () {
-                if (!isRevealed) return;
-                showVenuePage();
-            });
-
-            scratchCard.addEventListener("keydown", function (e) {
-                if (!isRevealed) return;
+            countdownTrigger.addEventListener("click", showVenuePage);
+            countdownTrigger.addEventListener("keydown", function (e) {
                 if (e.key === "Enter" || e.key === " ") {
                     e.preventDefault();
                     showVenuePage();
                 }
             });
-
             btnBack.addEventListener("click", showInvitePage);
 
             // ---------------------------------------------------------
-            // 5. Toast Helper
+            // 4. Toast Helper
             // ---------------------------------------------------------
             const toastEl = document.getElementById("toast");
             let toastTimer = null;
@@ -1214,7 +987,7 @@
             }
 
             // ---------------------------------------------------------
-            // 6. Copy Address (execCommand for iframe reliability)
+            // 5. Copy Address (execCommand for iframe reliability)
             // ---------------------------------------------------------
             const btnCopy = document.getElementById("btn-copy-address");
             const addressFull = "TK Garden Auditorium, Manjeri-Wandoor Rd, behind TKC Complex, opposite Lubna Theatre, Wandoor, Kerala 679328";
@@ -1237,7 +1010,7 @@
             });
 
             // ---------------------------------------------------------
-            // 7. Save to Calendar (.ics Download)
+            // 6. Save to Calendar (.ics Download)
             // ---------------------------------------------------------
             const btnCalendar = document.getElementById("btn-save-calendar");
             btnCalendar.addEventListener("click", function () {
@@ -1250,10 +1023,10 @@
                     "METHOD:PUBLISH",
                     "BEGIN:VEVENT",
                     "UID:shamil-shifana-wedding-20270124@invitation",
-                    "DTSTAMP:20261221T040000Z",
+                    "DTSTAMP:20261221T043700Z",
                     "DTSTART:20270124T063000Z",
                     "DTEND:20270124T093000Z",
-                    "SUMMARY:Wedding of Shamil & Shifana",
+                    "SUMMARY:Shamil & Shifana's Wedding",
                     "DESCRIPTION:With the blessings of Allah\\, we invite you to celebrate the wedding of Shamil & Shifana at TK Garden Auditorium\\, Wandoor\\, Kerala.",
                     "LOCATION:TK Garden Auditorium\\, Manjeri-Wandoor Rd\\, behind TKC Complex\\, opposite Lubna Theatre\\, Wandoor\\, Kerala 679328",
                     "END:VEVENT",
@@ -1265,7 +1038,7 @@
                     const url = URL.createObjectURL(blob);
                     const link = document.createElement("a");
                     link.href = url;
-                    link.download = "Wedding-of-Shamil-and-Shifana.ics";
+                    link.download = "Shamil-and-Shifana-Wedding.ics";
                     document.body.appendChild(link);
                     link.click();
                     document.body.removeChild(link);
